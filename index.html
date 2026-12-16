@@ -917,7 +917,11 @@
 
   function download() {
     var d = currentDoc();
-    var name = (d && d.title ? d.title : '제목 없음').replace(/[\\/:*?"<>|]/g, '_').slice(0, 60) + '.txt';
+    var base = (d && d.title ? d.title : '제목 없음')
+      .replace(/[\\/:*?"<>|]/g, '_')
+      .replace(/[.\s]+$/, '')
+      .slice(0, 60) || '제목 없음';
+    var name = base + '.txt';
     var blob = new Blob([ta.value], { type: 'text/plain;charset=utf-8' });
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
