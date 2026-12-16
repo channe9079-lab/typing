@@ -20,25 +20,31 @@
     --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
     --sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", "Noto Sans KR", sans-serif;
 
-    --base-1: #eae4d7;
+    --base-1: #c6c2b9;
 
-    --ink: #33291d;
-    --ink-soft: rgba(46, 36, 22, 0.82);
-    --ink-muted: rgba(46, 36, 22, 0.44);
-    --ink-faint: rgba(46, 36, 22, 0.32);
-    --caret: rgba(46, 36, 22, 0.55);
+    --ink: #32281c;
+    --ink-soft: rgba(44, 34, 21, 0.85);
+    --ink-muted: rgba(46, 36, 22, 0.50);
+    --ink-faint: rgba(46, 36, 22, 0.36);
+    --caret: rgba(46, 36, 22, 0.58);
 
-    --paper-grad: linear-gradient(180deg, #d8d1c3 0%, #ded7c7 100%);
-    --cool-grad: radial-gradient(90vmin 75vmin at 102% -10%, rgba(84, 110, 144, 0.26) 0%, rgba(100, 126, 154, 0.10) 46%, rgba(110, 134, 160, 0) 78%);
+    --paper-grad: linear-gradient(180deg, #c7c3ba 0%, #cac5ba 38%, #cdc6b8 100%);
+    --cool-grad:
+      radial-gradient(ellipse 92% 88% at 104% -12%, rgba(70, 84, 112, 0.36) 0%, rgba(82, 92, 116, 0.17) 40%, rgba(90, 98, 120, 0) 74%),
+      radial-gradient(ellipse 70% 52% at -6% -8%, rgba(74, 80, 98, 0.20) 0%, rgba(86, 90, 102, 0) 70%);
     --light-grad:
-      radial-gradient(68vmin 50vmin at 46% 61%, rgba(255, 197, 92, 0.42) 0%, rgba(255, 209, 128, 0.17) 36%, rgba(255, 216, 146, 0.05) 60%, rgba(255, 220, 160, 0) 80%),
-      radial-gradient(46vmin 40vmin at 2% 103%, rgba(255, 176, 56, 0.26) 0%, rgba(255, 186, 80, 0.08) 44%, rgba(255, 196, 110, 0) 78%),
-      linear-gradient(180deg, rgba(40, 30, 18, 0.14) 0%, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0) 60%, rgba(48, 35, 20, 0.05) 80%, rgba(48, 35, 20, 0.18) 100%);
-    --vign-box: inset 0 0 220px rgba(74, 54, 30, 0.30);
+      radial-gradient(ellipse 56% 38% at 37% 60%, rgba(255, 246, 219, 0.90) 0%, rgba(255, 238, 192, 0.62) 24%, rgba(255, 228, 164, 0.26) 52%, rgba(255, 222, 152, 0.07) 74%, rgba(255, 220, 150, 0) 88%),
+      radial-gradient(ellipse 72% 40% at 23% 102%, rgba(255, 214, 126, 0.62) 0%, rgba(255, 204, 112, 0.30) 36%, rgba(255, 198, 104, 0.08) 68%, rgba(255, 196, 100, 0) 86%),
+      radial-gradient(ellipse 46% 26% at 76% 106%, rgba(255, 203, 116, 0.20) 0%, rgba(255, 203, 116, 0) 80%),
+      linear-gradient(180deg, rgba(42, 44, 58, 0.30) 0%, rgba(48, 48, 58, 0.16) 16%, rgba(62, 56, 52, 0.05) 34%, rgba(0, 0, 0, 0) 50%),
+      radial-gradient(ellipse 130% 125% at 40% 62%, rgba(38, 32, 26, 0) 48%, rgba(38, 32, 26, 0.10) 76%, rgba(32, 28, 24, 0.28) 100%);
+    --beam-grad: conic-gradient(from -32deg at 23% 108%, rgba(255, 234, 172, 0) 0deg, rgba(255, 236, 178, 0.10) 12deg, rgba(255, 238, 184, 0.52) 26deg, rgba(255, 245, 206, 0.88) 40deg, rgba(255, 238, 188, 0.74) 52deg, rgba(255, 224, 152, 0.30) 67deg, rgba(255, 220, 144, 0) 84deg);
+    --beam-mask: radial-gradient(ellipse 82% 96% at 23% 108%, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.86) 20%, rgba(0, 0, 0, 0.52) 44%, rgba(0, 0, 0, 0.18) 66%, rgba(0, 0, 0, 0) 84%);
 
-    --rail-hi: #ffffff;
-    --rail-mid: #b9b1a2;
-    --rail-lo: #5c554a;
+    --rail-glow: radial-gradient(50% 100% at 42% 0%, rgba(255, 247, 224, 0.46), rgba(255, 240, 205, 0) 72%);
+    --rail-hi: #fffdf8;
+    --rail-mid: #b6ad9c;
+    --rail-lo: #51493d;
     --pill-1: #ffffff;
     --pill-2: #e5dfd2;
     --pill-line: rgba(72, 62, 48, 0.30);
@@ -50,24 +56,30 @@
   }
 
   html[data-theme="night"] {
-    --base-1: #0e0c08;
+    --base-1: #0f0d09;
 
-    --ink: #e6d9c0;
-    --ink-soft: rgba(226, 212, 186, 0.86);
-    --ink-muted: rgba(226, 212, 186, 0.42);
-    --ink-faint: rgba(226, 212, 186, 0.26);
-    --caret: rgba(226, 212, 186, 0.65);
+    --ink: #e9dcc3;
+    --ink-soft: rgba(230, 216, 190, 0.88);
+    --ink-muted: rgba(226, 212, 186, 0.46);
+    --ink-faint: rgba(226, 212, 186, 0.28);
+    --caret: rgba(226, 212, 186, 0.68);
 
-    --paper-grad: linear-gradient(180deg, #12100b 0%, #171410 100%);
-    --cool-grad: radial-gradient(90vmin 75vmin at 102% -10%, rgba(56, 78, 108, 0.30) 0%, rgba(66, 88, 118, 0.12) 46%, rgba(0, 0, 0, 0) 78%);
+    --paper-grad: linear-gradient(180deg, #15130f 0%, #13110d 40%, #0f0d09 100%);
+    --cool-grad:
+      radial-gradient(ellipse 92% 88% at 104% -12%, rgba(58, 80, 112, 0.34) 0%, rgba(66, 88, 116, 0.14) 42%, rgba(70, 90, 120, 0) 74%),
+      radial-gradient(ellipse 70% 52% at -6% -8%, rgba(40, 44, 58, 0.30) 0%, rgba(40, 44, 58, 0) 70%);
     --light-grad:
-      radial-gradient(70vmin 52vmin at 46% 61%, rgba(255, 150, 50, 0.34) 0%, rgba(255, 172, 82, 0.13) 38%, rgba(255, 180, 96, 0.04) 62%, rgba(0, 0, 0, 0) 82%),
-      radial-gradient(46vmin 40vmin at 2% 103%, rgba(255, 136, 34, 0.22) 0%, rgba(255, 146, 44, 0.07) 46%, rgba(0, 0, 0, 0) 80%),
-      linear-gradient(180deg, rgba(0, 0, 0, 0.20) 0%, rgba(0, 0, 0, 0) 22%, rgba(0, 0, 0, 0) 56%, rgba(0, 0, 0, 0.08) 78%, rgba(0, 0, 0, 0.30) 100%);
-    --vign-box: inset 0 0 230px rgba(0, 0, 0, 0.66);
+      radial-gradient(ellipse 58% 40% at 37% 60%, rgba(255, 170, 78, 0.40) 0%, rgba(255, 156, 62, 0.22) 28%, rgba(255, 148, 54, 0.08) 56%, rgba(255, 144, 50, 0) 84%),
+      radial-gradient(ellipse 74% 42% at 23% 102%, rgba(255, 138, 42, 0.42) 0%, rgba(255, 132, 38, 0.18) 38%, rgba(255, 128, 36, 0.05) 68%, rgba(255, 128, 36, 0) 86%),
+      radial-gradient(ellipse 46% 26% at 76% 106%, rgba(255, 130, 40, 0.14) 0%, rgba(255, 130, 40, 0) 80%),
+      linear-gradient(180deg, rgba(0, 0, 0, 0.42) 0%, rgba(0, 0, 0, 0.20) 18%, rgba(0, 0, 0, 0.04) 36%, rgba(0, 0, 0, 0) 50%),
+      radial-gradient(ellipse 130% 125% at 40% 62%, rgba(0, 0, 0, 0) 42%, rgba(0, 0, 0, 0.22) 72%, rgba(0, 0, 0, 0.62) 100%);
+    --beam-grad: conic-gradient(from -32deg at 23% 108%, rgba(255, 150, 58, 0) 0deg, rgba(255, 156, 62, 0.08) 12deg, rgba(255, 166, 74, 0.36) 26deg, rgba(255, 182, 92, 0.62) 40deg, rgba(255, 170, 80, 0.50) 52deg, rgba(255, 150, 60, 0.20) 67deg, rgba(255, 146, 56, 0) 84deg);
+    --beam-mask: radial-gradient(ellipse 82% 96% at 23% 108%, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.86) 20%, rgba(0, 0, 0, 0.52) 44%, rgba(0, 0, 0, 0.18) 66%, rgba(0, 0, 0, 0) 84%);
 
-    --rail-hi: #9a9080;
-    --rail-mid: #4f483d;
+    --rail-glow: radial-gradient(50% 100% at 42% 0%, rgba(255, 190, 110, 0.24), rgba(255, 180, 96, 0) 72%);
+    --rail-hi: #a89d8a;
+    --rail-mid: #524a3f;
     --rail-lo: #1c1812;
     --pill-1: #ddd1b9;
     --pill-2: #a1937f;
@@ -126,8 +138,22 @@
     z-index: 5;
     pointer-events: none;
     background: var(--light-grad);
-    box-shadow: var(--vign-box);
-    transition: background .45s ease, box-shadow .45s ease;
+    transition: background .45s ease;
+  }
+
+  /* the stand lamp below the screen: a soft cone rising from the lower left
+     toward the upper right */
+  .beam {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: var(--beam-grad);
+    -webkit-mask-image: var(--beam-mask);
+    mask-image: var(--beam-mask);
+    filter: blur(16px);
+    opacity: 0.92;
+    transition: opacity .45s ease;
   }
 
   .grain {
@@ -228,9 +254,10 @@
     right: 2%;
     top: 0;
     height: 30px;
-    background: radial-gradient(50% 100% at 50% 0%, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0) 72%);
+    background: var(--rail-glow);
     filter: blur(5px);
     opacity: .9;
+    transition: background .45s ease;
   }
 
   .rail {
@@ -496,6 +523,7 @@
 </head>
 <body>
   <main class="paper" id="paper">
+    <div class="beam" aria-hidden="true"></div>
     <div class="grain" aria-hidden="true"></div>
 
     <div class="scroll" id="scroll">
